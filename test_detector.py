@@ -1,7 +1,7 @@
 import cv2
 from detector import ObjectDetector
 
-cap = cv2.VideoCapture("luxonis_task_video.mp4")
+cap = cv2.VideoCapture("sample_video.mp4")
 detector = ObjectDetector()
 
 while True:
